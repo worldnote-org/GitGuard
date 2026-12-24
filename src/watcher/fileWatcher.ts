@@ -1,5 +1,5 @@
 /**
- * GitGuard - File Watcher
+ * WorldNote Commit - File Watcher
  * 
  * Monitors file system for creation of risky files.
  * Provides real-time warnings with actionable suggestions.
@@ -248,7 +248,7 @@ export class FileWatcher {
     const patternCount = byPattern.size;
     const fileCount = events.length;
 
-    const message = `GitGuard: ${fileCount} risky file(s) detected matching ${patternCount} pattern(s)`;
+    const message = `WorldNote Commit: ${fileCount} risky file(s) detected matching ${patternCount} pattern(s)`;
     
     const result = await vscode.window.showWarningMessage(
       message,
@@ -279,7 +279,7 @@ export class FileWatcher {
   private showBatchDetails(events: RiskyFileEvent[]): void {
     this.outputChannel.clear();
     this.outputChannel.appendLine('═══════════════════════════════════════════════════════════');
-    this.outputChannel.appendLine('  GitGuard - Risky Files Detected');
+    this.outputChannel.appendLine('  WorldNote Commit - Risky Files Detected');
     this.outputChannel.appendLine('═══════════════════════════════════════════════════════════');
     this.outputChannel.appendLine('');
 

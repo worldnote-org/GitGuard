@@ -1,10 +1,10 @@
 /**
- * GitGuard - VS Code Extension
+ * WorldNote Commit - VS Code Extension
  * 
  * Proactively prevents accidental commits of sensitive files
  * by intelligently managing .gitignore.
  * 
- * @author GitGuard
+ * @author WorldNote Commit
  * @license MIT
  */
 
@@ -40,7 +40,7 @@ class GitGuardExtension {
     this.context = context;
     
     // Create output channel for logging
-    this.outputChannel = vscode.window.createOutputChannel('GitGuard');
+    this.outputChannel = vscode.window.createOutputChannel('WorldNote Commit');
     context.subscriptions.push(this.outputChannel);
 
     // Initialize components
@@ -69,11 +69,11 @@ class GitGuardExtension {
    * Activate the extension
    */
   async activate(): Promise<void> {
-    this.log('GitGuard extension activating...');
+    this.log('WorldNote Commit extension activating...');
 
     // Check if enabled
     if (!this.getConfig().enabled) {
-      this.log('GitGuard is disabled in settings');
+      this.log('WorldNote Commit is disabled in settings');
       return;
     }
 
@@ -86,7 +86,7 @@ class GitGuardExtension {
     // Initialize components
     await this.initialize();
 
-    this.log('GitGuard extension activated successfully');
+    this.log('WorldNote Commit extension activated successfully');
   }
 
   /**
@@ -188,7 +188,7 @@ class GitGuardExtension {
     // Handle enable/disable
     if (!config.enabled) {
       this.fileWatcher.stop();
-      this.log('GitGuard disabled');
+      this.log('WorldNote Commit disabled');
       return;
     }
 
@@ -228,7 +228,7 @@ class GitGuardExtension {
     // Show results
     this.outputChannel.clear();
     this.outputChannel.appendLine('═══════════════════════════════════════════════════════════');
-    this.outputChannel.appendLine('  GitGuard - Workspace Scan Results');
+    this.outputChannel.appendLine('  WorldNote Commit - Workspace Scan Results');
     this.outputChannel.appendLine('═══════════════════════════════════════════════════════════');
     this.outputChannel.appendLine('');
     
@@ -423,7 +423,7 @@ class GitGuardExtension {
 
     await vscode.window.showQuickPick(items, {
       placeHolder: 'Detected frameworks in your workspace',
-      title: 'GitGuard: Detected Frameworks',
+      title: 'WorldNote Commit: Detected Frameworks',
     });
   }
 

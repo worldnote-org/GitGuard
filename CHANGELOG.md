@@ -1,5 +1,10 @@
 # Changelog
 
+## WorldNote edition — 0.1.2
+
+- Relaunched GitGuard as WorldNote Commit under `worldnote.worldnote-commit`.
+- Existing command IDs and settings keys are retained. Legacy extension users should disable or uninstall the previous edition before switching.
+
 All notable changes to the GitGuard extension will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),

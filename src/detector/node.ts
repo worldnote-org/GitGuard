@@ -1,5 +1,5 @@
 /**
- * GitGuard - Node.js / JavaScript Detector
+ * WorldNote Commit - Node.js / JavaScript Detector
  * 
  * Detects JavaScript/TypeScript frameworks:
  * - Node.js (generic)

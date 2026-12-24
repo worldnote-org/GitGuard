@@ -1,5 +1,5 @@
 /**
- * GitGuard - Git Module Exports
+ * WorldNote Commit - Git Module Exports
  */
 
 export { GitIgnoreHandler } from './gitignore';

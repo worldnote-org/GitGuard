@@ -1,5 +1,5 @@
 /**
- * GitGuard - Rule Engine
+ * WorldNote Commit - Rule Engine
  * 
  * Loads and manages gitignore rules from JSON files.
  * Provides rule lookup by framework and severity.

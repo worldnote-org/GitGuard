@@ -1,5 +1,5 @@
 /**
- * GitGuard - Python Detector
+ * WorldNote Commit - Python Detector
  * 
  * Detects Python frameworks:
  * - Python (generic)

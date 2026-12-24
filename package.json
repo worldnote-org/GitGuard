@@ -1,6 +1,6 @@
 {
-  "name": "gitguard",
-  "displayName": "GitGuard",
+  "name": "worldnote-commit",
+  "displayName": "WorldNote Commit",
   "description": "Proactively prevents accidental commits of sensitive files by intelligently managing .gitignore",
   "version": "0.1.2",
   "publisher": "worldnote",
@@ -52,28 +52,28 @@
     "commands": [
       {
         "command": "gitguard.scanWorkspace",
-        "title": "GitGuard: Scan Workspace for Risky Files"
+        "title": "WorldNote Commit: Scan Workspace for Risky Files"
       },
       {
         "command": "gitguard.addToGitignore",
-        "title": "GitGuard: Add Pattern to .gitignore"
+        "title": "WorldNote Commit: Add Pattern to .gitignore"
       },
       {
         "command": "gitguard.showDetectedFrameworks",
-        "title": "GitGuard: Show Detected Frameworks"
+        "title": "WorldNote Commit: Show Detected Frameworks"
       },
       {
         "command": "gitguard.suggestGitignoreRules",
-        "title": "GitGuard: Suggest .gitignore Rules"
+        "title": "WorldNote Commit: Suggest .gitignore Rules"
       }
     ],
     "configuration": {
-      "title": "GitGuard",
+      "title": "WorldNote Commit",
       "properties": {
         "gitGuard.enabled": {
           "type": "boolean",
           "default": true,
-          "description": "Enable or disable GitGuard extension"
+          "description": "Enable or disable WorldNote Commit extension"
         },
         "gitGuard.autoSuggest": {
           "type": "boolean",

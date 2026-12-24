@@ -1,5 +1,5 @@
 /**
- * GitGuard - UI Module Exports
+ * WorldNote Commit - UI Module Exports
  */
 
 export { NotificationManager } from './notifications';

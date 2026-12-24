@@ -1,5 +1,5 @@
 /**
- * GitGuard - Type Definitions
+ * WorldNote Commit - Type Definitions
  * 
  * Central type definitions for the extension.
  * Keeping types in one place ensures consistency across modules.

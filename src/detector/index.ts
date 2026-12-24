@@ -1,5 +1,5 @@
 /**
- * GitGuard - Detection Engine
+ * WorldNote Commit - Detection Engine
  * 
  * Coordinates all framework detectors and provides a unified API.
  * Supports monorepos with multiple frameworks.

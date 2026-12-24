@@ -1,5 +1,5 @@
 /**
- * GitGuard - Watcher Module Exports
+ * WorldNote Commit - Watcher Module Exports
  */
 
 export { FileWatcher } from './fileWatcher';

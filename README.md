@@ -1,10 +1,10 @@
-# GitGuard - VS Code Extension
+# WorldNote Commit - VS Code Extension
 
-> **WorldNote migration:** This project is maintained by [WorldNote](https://worldnote.in). The WorldNote edition uses the extension ID `worldnote.gitguard`, replacing [`codewithmishu.gitguard`](https://marketplace.visualstudio.com/items?itemName=codewithmishu.gitguard). When installing the WorldNote edition, disable or uninstall the legacy extension to avoid duplicate commands. Existing settings keys are retained; extension-specific stored state may require migration.
+> **WorldNote migration:** WorldNote Commit (formerly GitGuard) is maintained by [WorldNote](https://worldnote.in). The WorldNote edition uses the extension ID `worldnote.worldnote-commit`, replacing [`codewithmishu.gitguard`](https://marketplace.visualstudio.com/items?itemName=codewithmishu.gitguard). When installing the WorldNote edition, disable or uninstall the legacy extension to avoid duplicate commands. Existing settings keys are retained; extension-specific stored state may require migration.
 
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Extension-blue.svg)](https://marketplace.visualstudio.com/items?itemName=worldnote.gitguard)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Extension-blue.svg)](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-commit)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/worldnote-org/GitGuard)
 
 > An open-source VS Code extension that proactively prevents accidental commits of sensitive files by intelligently managing .gitignore
@@ -27,11 +27,11 @@
 **Option 1: From VS Code Marketplace**
 1. Open VS Code
 2. Go to Extensions (`Ctrl+Shift+X` / `Cmd+Shift+X`)
-3. Search for "GitGuard"
+3. Search for "WorldNote Commit"
 4. Click Install
 
 **Option 2: Install from .vsix file**
-1. Download the latest `gitguard-x.x.x.vsix` from [Releases](https://github.com/worldnote-org/GitGuard/releases)
+1. Download the latest `worldnote-commit-x.x.x.vsix` from [Releases](https://github.com/worldnote-org/GitGuard/releases)
 2. Open VS Code
 3. Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 4. Run `Extensions: Install from VSIX...`
@@ -49,11 +49,11 @@ npm run compile
 ### First Use
 
 1. Open any project with `package.json`, `requirements.txt`, or `pom.xml`
-2. GitGuard will automatically detect your frameworks
+2. WorldNote Commit will automatically detect your frameworks
 3. If .gitignore patterns are missing, you'll get a friendly notification
 4. Choose "Suggest Rules" to review and add recommended patterns
 
-That's it! GitGuard now protects your commits automatically.
+That's it! WorldNote Commit now protects your commits automatically.
 
 ## 🎯 Supported Frameworks
 
@@ -67,7 +67,7 @@ That's it! GitGuard now protects your commits automatically.
 
 ## ⚙️ Configuration
 
-GitGuard respects your preferences with these settings:
+WorldNote Commit respects your preferences with these settings:
 
 ```json
 {
@@ -93,10 +93,10 @@ GitGuard respects your preferences with these settings:
 
 Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and run:
 
-- **GitGuard: Scan Workspace** - Full security audit of your project
-- **GitGuard: Show Detected Frameworks** - View detected technologies
-- **GitGuard: Suggest .gitignore Rules** - Review and add missing patterns
-- **GitGuard: Add Pattern to .gitignore** - Manually add a custom pattern
+- **WorldNote Commit: Scan Workspace** - Full security audit of your project
+- **WorldNote Commit: Show Detected Frameworks** - View detected technologies
+- **WorldNote Commit: Suggest .gitignore Rules** - Review and add missing patterns
+- **WorldNote Commit: Add Pattern to .gitignore** - Manually add a custom pattern
 
 ## 🛡️ How It Protects You
 
@@ -130,7 +130,7 @@ Automatically scans your project and detects:
 
 ## 🏗️ Architecture
 
-GitGuard is built with a modular, extensible architecture:
+WorldNote Commit is built with a modular, extensible architecture:
 
 ```
 src/
@@ -165,7 +165,7 @@ src/
 
 ## 🤝 Contributing
 
-GitGuard is **open source** and welcomes contributions!
+WorldNote Commit is **open source** and welcomes contributions!
 
 ### Ways to Contribute
 
@@ -215,7 +215,7 @@ npm run watch
 
 MIT License - see [LICENSE](LICENSE) file.
 
-**GitGuard** is built by developers, for developers. It's completely **free** and **open source**.
+**WorldNote Commit** is built by developers, for developers. It's completely **free** and **open source**.
 
 ## 🙏 Acknowledgments
 
@@ -226,7 +226,7 @@ MIT License - see [LICENSE](LICENSE) file.
 
 ---
 
-**⭐ If GitGuard helps you, please star the repo and share with your team!**
+**⭐ If WorldNote Commit helps you, please star the repo and share with your team!**
 
 **🐛 Found an issue?** [Report it here](https://github.com/worldnote-org/GitGuard/issues)
 

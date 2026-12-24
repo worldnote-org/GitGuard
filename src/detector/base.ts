@@ -1,5 +1,5 @@
 /**
- * GitGuard - Base Detector
+ * WorldNote Commit - Base Detector
  * 
  * Abstract base class for framework detection.
  * Each language/framework family extends this.

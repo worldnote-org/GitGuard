@@ -1,5 +1,5 @@
 /**
- * GitGuard - Java Detector
+ * WorldNote Commit - Java Detector
  * 
  * Detects Java build tools:
  * - Maven

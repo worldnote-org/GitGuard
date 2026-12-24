@@ -1,5 +1,5 @@
 /**
- * GitGuard - Notification UI
+ * WorldNote Commit - Notification UI
  * 
  * User-friendly notifications with clear explanations and actions.
  * Follows UX principles: no spam, explain why, always ask.
@@ -45,7 +45,7 @@ export class NotificationManager {
     const frameworkNames = frameworks.map(f => f.name).join(', ');
     const criticalCount = missingRules.filter(r => r.severity === 'critical').length;
     
-    let message = `GitGuard detected: ${frameworkNames}`;
+    let message = `WorldNote Commit detected: ${frameworkNames}`;
     
     if (criticalCount > 0) {
       message += `\n\n⚠️ ${criticalCount} critical pattern(s) missing from .gitignore`;
@@ -86,7 +86,7 @@ export class NotificationManager {
     const selected = await vscode.window.showQuickPick(items, {
       canPickMany: true,
       placeHolder: 'Select patterns to add to .gitignore',
-      title: 'GitGuard: Add to .gitignore',
+      title: 'WorldNote Commit: Add to .gitignore',
     });
 
     if (!selected) return [];
@@ -106,7 +106,7 @@ export class NotificationManager {
     }
 
     const severityIcon = this.getSeverityIcon(event.rule.severity);
-    const message = `${severityIcon} GitGuard: "${event.filePath}" should be in .gitignore`;
+    const message = `${severityIcon} WorldNote Commit: "${event.filePath}" should be in .gitignore`;
     const detail = event.rule.reason;
 
     const actions: NotificationAction[] = [
@@ -221,7 +221,7 @@ export class NotificationManager {
   showDetailedWarnings(warnings: StagedFileWarning[]): void {
     this.outputChannel.clear();
     this.outputChannel.appendLine('═══════════════════════════════════════════════════════════');
-    this.outputChannel.appendLine('  GitGuard - Staged File Analysis');
+    this.outputChannel.appendLine('  WorldNote Commit - Staged File Analysis');
     this.outputChannel.appendLine('═══════════════════════════════════════════════════════════');
     this.outputChannel.appendLine('');
 
@@ -270,12 +270,12 @@ export class NotificationManager {
   async showPatternsAdded(patterns: string[], alreadyExisted: string[]): Promise<void> {
     if (patterns.length === 0 && alreadyExisted.length > 0) {
       vscode.window.showInformationMessage(
-        `GitGuard: All ${alreadyExisted.length} pattern(s) already in .gitignore`
+        `WorldNote Commit: All ${alreadyExisted.length} pattern(s) already in .gitignore`
       );
       return;
     }
 
-    const message = `GitGuard: Added ${patterns.length} pattern(s) to .gitignore`;
+    const message = `WorldNote Commit: Added ${patterns.length} pattern(s) to .gitignore`;
     const result = await vscode.window.showInformationMessage(
       message,
       'Open .gitignore'
@@ -296,8 +296,8 @@ export class NotificationManager {
    */
   showError(message: string, error?: Error): void {
     const fullMessage = error 
-      ? `GitGuard: ${message} - ${error.message}`
-      : `GitGuard: ${message}`;
+      ? `WorldNote Commit: ${message} - ${error.message}`
+      : `WorldNote Commit: ${message}`;
     
     vscode.window.showErrorMessage(fullMessage);
     this.outputChannel.appendLine(`[ERROR] ${fullMessage}`);
@@ -307,7 +307,7 @@ export class NotificationManager {
    * Show info message
    */
   showInfo(message: string): void {
-    vscode.window.showInformationMessage(`GitGuard: ${message}`);
+    vscode.window.showInformationMessage(`WorldNote Commit: ${message}`);
   }
 
   /**

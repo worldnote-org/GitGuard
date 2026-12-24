@@ -1,5 +1,5 @@
 /**
- * GitGuard - Commit Scanner
+ * WorldNote Commit - Commit Scanner
  * 
  * Scans staged files before commit to detect sensitive files.
  * Uses VS Code's Git extension API.
