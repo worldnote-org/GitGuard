@@ -2,16 +2,16 @@
   "name": "gitguard",
   "displayName": "GitGuard",
   "description": "Proactively prevents accidental commits of sensitive files by intelligently managing .gitignore",
-  "version": "0.1.1",
-  "publisher": "codewithmishu",
+  "version": "0.1.2",
+  "publisher": "worldnote",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/gitguard/gitguard-vscode"
+    "url": "https://github.com/worldnote-org/GitGuard.git"
   },
-  "homepage": "https://codewithmishu.in",
+  "homepage": "https://github.com/worldnote-org/GitGuard#readme",
   "bugs": {
-    "url": "https://github.com/gitguard/gitguard-vscode/issues"
+    "url": "https://github.com/worldnote-org/GitGuard/issues"
   },
   "icon": "icon.png",
   "galleryBanner": {
