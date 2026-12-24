@@ -49,8 +49,8 @@ This is the inaugural release of GitGuard! 🎊
 
 ### Option 2: Build from Source
 ```bash
-git clone https://github.com/CodeWithMishu/GitGuard.git
-cd GitGuard
+git clone https://github.com/worldnote-org/worldnote-commit.git
+cd worldnote-commit
 npm install
 npm run compile
 # Press F5 in VS Code to launch Extension Development Host
@@ -78,9 +78,9 @@ GitGuard prioritizes security with three severity levels:
 
 GitGuard is open source and welcomes contributions!
 
-- 🐛 [Report bugs](https://github.com/CodeWithMishu/GitGuard/issues)
-- 💡 [Request features](https://github.com/CodeWithMishu/GitGuard/issues)
-- 🔧 [Contribute code](https://github.com/CodeWithMishu/GitGuard/pulls)
+- 🐛 [Report bugs](https://github.com/worldnote-org/worldnote-commit/issues)
+- 💡 [Request features](https://github.com/worldnote-org/worldnote-commit/issues)
+- 🔧 [Contribute code](https://github.com/worldnote-org/worldnote-commit/pulls)
 - 📋 Add new framework rules
 
 ## 🙏 What's Next?
@@ -94,4 +94,4 @@ GitGuard is open source and welcomes contributions!
 
 **⭐ If GitGuard helps secure your code, please star the repo!**
 
-**🐛 Found an issue?** → [Report it here](https://github.com/CodeWithMishu/GitGuard/issues)
+**🐛 Found an issue?** → [Report it here](https://github.com/worldnote-org/worldnote-commit/issues)

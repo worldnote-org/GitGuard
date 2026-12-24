@@ -5,7 +5,7 @@
 
 [![Open Source](https://img.shields.io/badge/Open%20Source-MIT-green.svg)](https://opensource.org/licenses/MIT)
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Extension-blue.svg)](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-commit)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/worldnote-org/GitGuard)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/worldnote-org/worldnote-commit)
 
 > An open-source VS Code extension that proactively prevents accidental commits of sensitive files by intelligently managing .gitignore
 
@@ -31,7 +31,7 @@
 4. Click Install
 
 **Option 2: Install from .vsix file**
-1. Download the latest `worldnote-commit-x.x.x.vsix` from [Releases](https://github.com/worldnote-org/GitGuard/releases)
+1. Download the latest `worldnote-commit-x.x.x.vsix` from [Releases](https://github.com/worldnote-org/worldnote-commit/releases)
 2. Open VS Code
 3. Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 4. Run `Extensions: Install from VSIX...`
@@ -39,8 +39,8 @@
 
 **Option 3: Build from Source**
 ```bash
-git clone https://github.com/worldnote-org/GitGuard.git
-cd GitGuard
+git clone https://github.com/worldnote-org/worldnote-commit.git
+cd worldnote-commit
 npm install
 npm run compile
 # Press F5 to launch Extension Development Host
@@ -169,7 +169,7 @@ WorldNote Commit is **open source** and welcomes contributions!
 
 ### Ways to Contribute
 
-- 🐛 **Report bugs** in [Issues](https://github.com/worldnote-org/GitGuard/issues)
+- 🐛 **Report bugs** in [Issues](https://github.com/worldnote-org/worldnote-commit/issues)
 - 💡 **Suggest features** or new framework support
 - 📝 **Improve documentation** 
 - 🔧 **Add new framework detectors**
@@ -180,8 +180,8 @@ WorldNote Commit is **open source** and welcomes contributions!
 
 ```bash
 # Clone the repository
-git clone https://github.com/worldnote-org/GitGuard.git
-cd GitGuard
+git clone https://github.com/worldnote-org/worldnote-commit.git
+cd worldnote-commit
 
 # Install dependencies
 npm install
@@ -228,6 +228,6 @@ MIT License - see [LICENSE](LICENSE) file.
 
 **⭐ If WorldNote Commit helps you, please star the repo and share with your team!**
 
-**🐛 Found an issue?** [Report it here](https://github.com/worldnote-org/GitGuard/issues)
+**🐛 Found an issue?** [Report it here](https://github.com/worldnote-org/worldnote-commit/issues)
 
-**💬 Questions or ideas?** [Start a discussion](https://github.com/worldnote-org/GitGuard/discussions)
+**💬 Questions or ideas?** [Start a discussion](https://github.com/worldnote-org/worldnote-commit/discussions)
