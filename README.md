@@ -1,8 +1,11 @@
 # GitGuard - VS Code Extension
 
+> **WorldNote migration:** This project is maintained by [WorldNote](https://worldnote.in). The replacement extension ID is `worldnote.gitguard` (release pending). Until it is published, use the [existing VS Code Marketplace listing](https://marketplace.visualstudio.com/items?itemName=codewithmishu.gitguard). After the replacement is available, install it and disable or uninstall the legacy extension to avoid duplicate commands. Your existing settings keys are retained; extension-specific stored state may require migration.
+
+
 [![Open Source](https://img.shields.io/badge/Open%20Source-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Extension-blue.svg)](https://marketplace.visualstudio.com/items?itemName=gitguard.gitguard)
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/gitguard/gitguard-vscode)
+[![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Extension-blue.svg)](https://marketplace.visualstudio.com/items?itemName=codewithmishu.gitguard)
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/worldnote-org/GitGuard)
 
 > An open-source VS Code extension that proactively prevents accidental commits of sensitive files by intelligently managing .gitignore
 
@@ -28,7 +31,7 @@
 4. Click Install
 
 **Option 2: Install from .vsix file**
-1. Download the latest `gitguard-x.x.x.vsix` from [Releases](https://github.com/gitguard/gitguard-vscode/releases)
+1. Download the latest `gitguard-x.x.x.vsix` from [Releases](https://github.com/worldnote-org/GitGuard/releases)
 2. Open VS Code
 3. Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 4. Run `Extensions: Install from VSIX...`
@@ -36,7 +39,7 @@
 
 **Option 3: Build from Source**
 ```bash
-git clone https://github.com/codewithmishu/GitGuard.git
+git clone https://github.com/worldnote-org/GitGuard.git
 cd GitGuard
 npm install
 npm run compile
@@ -166,7 +169,7 @@ GitGuard is **open source** and welcomes contributions!
 
 ### Ways to Contribute
 
-- 🐛 **Report bugs** in [Issues](https://github.com/gitguard/gitguard-vscode/issues)
+- 🐛 **Report bugs** in [Issues](https://github.com/worldnote-org/GitGuard/issues)
 - 💡 **Suggest features** or new framework support
 - 📝 **Improve documentation** 
 - 🔧 **Add new framework detectors**
@@ -177,8 +180,8 @@ GitGuard is **open source** and welcomes contributions!
 
 ```bash
 # Clone the repository
-git clone https://github.com/gitguard/gitguard-vscode.git
-cd gitguard-vscode
+git clone https://github.com/worldnote-org/GitGuard.git
+cd GitGuard
 
 # Install dependencies
 npm install
@@ -225,6 +228,6 @@ MIT License - see [LICENSE](LICENSE) file.
 
 **⭐ If GitGuard helps you, please star the repo and share with your team!**
 
-**🐛 Found an issue?** [Report it here](https://github.com/gitguard/gitguard-vscode/issues)
+**🐛 Found an issue?** [Report it here](https://github.com/worldnote-org/GitGuard/issues)
 
-**💬 Questions or ideas?** [Start a discussion](https://github.com/gitguard/gitguard-vscode/discussions)
+**💬 Questions or ideas?** [Start a discussion](https://github.com/worldnote-org/GitGuard/discussions)
