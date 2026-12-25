@@ -1,8 +1,8 @@
 {
   "name": "worldnote-commit",
   "displayName": "WorldNote Commit",
-  "description": "Proactively prevents accidental commits of sensitive files by intelligently managing .gitignore",
-  "version": "0.1.4",
+  "description": "Git safety and smart .gitignore for VS Code. Detect risky staged files, suggest framework-specific ignore rules and help prevent accidental secret commits.",
+  "version": "0.1.5",
   "publisher": "worldnote",
   "license": "MIT",
   "repository": {
@@ -28,16 +28,24 @@
   "keywords": [
     "git",
     "gitignore",
-    "security",
-    "env",
-    "secrets",
-    "framework",
+    "git ignore",
+    "pre-commit",
+    "secret protection",
+    "git security",
+    "staged files",
+    "environment variables",
+    "api keys",
+    "developer tools",
+    "source control",
     "nodejs",
     "python",
     "java",
     "react",
+    "nextjs",
     "vue",
-    "django"
+    "django",
+    "gitguard",
+    "worldnote"
   ],
   "activationEvents": [
     "workspaceContains:**/.git",

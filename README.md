@@ -1,4 +1,12 @@
-# WorldNote Commit - VS Code Extension
+# WorldNote Commit
+
+Smart Git safety checks and framework-aware `.gitignore` suggestions, directly in VS Code. Review risky files before committing and keep project-specific ignore rules organized.
+
+[Install from VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-commit) · [Report an issue](https://github.com/worldnote-org/worldnote-commit/issues) · [WorldNote](https://worldnote.in)
+
+```bash
+code --install-extension worldnote.worldnote-commit
+```
 
 > **WorldNote migration:** WorldNote Commit (formerly GitGuard) is maintained by [WorldNote](https://worldnote.in). The WorldNote edition uses the extension ID `worldnote.worldnote-commit`, replacing [`codewithmishu.gitguard`](https://marketplace.visualstudio.com/items?itemName=codewithmishu.gitguard). When installing the WorldNote edition, disable or uninstall the legacy extension to avoid duplicate commands. Existing settings keys are retained; extension-specific stored state may require migration.
 
@@ -7,14 +15,12 @@
 [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code-Extension-blue.svg)](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-commit)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/worldnote-org/worldnote-commit)
 
-> An open-source VS Code extension that proactively prevents accidental commits of sensitive files by intelligently managing .gitignore
-
-**Never accidentally commit secrets, API keys, or build artifacts again!**
+**Review risky files before committing.** This extension helps reduce accidental exposure, but it is not a substitute for secret scanning, repository policies, or careful code review.
 
 ## ✨ Features
 
 - 🔍 **Smart Framework Detection**: Automatically detects Node.js, Python, Java, React, Vue, Angular, Django, Flask, and more
-- 🛡️ **Pre-commit Security**: Blocks commits with critical security risks (env files, secrets, databases)
+- 🛡️ **Pre-commit Security**: Flags critical staged-file risks and can block supported commit flows (env files, secrets, databases)
 - 📁 **Intelligent .gitignore**: Suggests framework-specific rules with clear explanations
 - 👀 **Real-time Monitoring**: Watches for risky file creation and offers instant fixes
 - 🎛️ **Developer-Friendly**: Always explains why, never acts without permission
@@ -53,7 +59,7 @@ npm run compile
 3. If .gitignore patterns are missing, you'll get a friendly notification
 4. Choose "Suggest Rules" to review and add recommended patterns
 
-That's it! WorldNote Commit now protects your commits automatically.
+Review the suggested rules and staged-file warnings before committing. Existing settings retain the `gitGuard` prefix for compatibility.
 
 ## 🎯 Supported Frameworks
 
@@ -93,7 +99,7 @@ WorldNote Commit respects your preferences with these settings:
 
 Open Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and run:
 
-- **WorldNote Commit: Scan Workspace** - Full security audit of your project
+- **WorldNote Commit: Scan Workspace** - Scan your workspace for risky files and missing ignore rules
 - **WorldNote Commit: Show Detected Frameworks** - View detected technologies
 - **WorldNote Commit: Suggest .gitignore Rules** - Review and add missing patterns
 - **WorldNote Commit: Add Pattern to .gitignore** - Manually add a custom pattern
@@ -112,7 +118,7 @@ Automatically scans your project and detects:
 
 | Level | Examples | Action |
 |-------|----------|--------|
-| 🚨 **Critical** | `.env`, `secrets.json`, `db.sqlite3` | Blocks commit, requires attention |
+| 🚨 **Critical** | `.env`, `secrets.json`, `db.sqlite3` | Requires review; may block supported commits |
 | ⚠️ **Recommended** | `node_modules/`, `__pycache__/`, `target/` | Strong suggestion |
 | ℹ️ **Optional** | `.DS_Store`, `*.log`, `.idea/` | Nice to have |
 
@@ -231,3 +237,9 @@ MIT License - see [LICENSE](LICENSE) file.
 **🐛 Found an issue?** [Report it here](https://github.com/worldnote-org/worldnote-commit/issues)
 
 **💬 Questions or ideas?** [Start a discussion](https://github.com/worldnote-org/worldnote-commit/discussions)
+
+## More WorldNote developer tools
+
+- [WorldNote Theme](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-theme)
+- [WorldNote Tunnel](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-tunnel)
+- [WorldNote Launch](https://marketplace.visualstudio.com/items?itemName=worldnote.worldnote-launch)

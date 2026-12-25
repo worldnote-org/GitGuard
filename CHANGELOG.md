@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.5
+
+- Improve Marketplace description, relevant search keywords, installation guidance and product documentation.
+- Clarify behavior and limitations; no changes to runtime functionality or extension IDs.
+
 ## 0.1.4
 
 - Repair the WorldNote Commit PNG icon encoding and validate the image.
