@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+- Repair the WorldNote Commit PNG icon encoding and validate the image.
+- No extension behavior changes.
+
 ## 0.1.3
 
 - Replace the legacy personal icon with the WorldNote Commit brand mark.
