@@ -2,7 +2,7 @@
   "name": "worldnote-commit",
   "displayName": "WorldNote Commit",
   "description": "Proactively prevents accidental commits of sensitive files by intelligently managing .gitignore",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "publisher": "worldnote",
   "license": "MIT",
   "repository": {

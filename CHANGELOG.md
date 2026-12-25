@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.3
+
+- Replace the legacy personal icon with the WorldNote Commit brand mark.
+- No command IDs, settings keys, or extension behavior changed.
+
+
 ## WorldNote edition — 0.1.2
 
 - Relaunched GitGuard as WorldNote Commit under `worldnote.worldnote-commit`.
